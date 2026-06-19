@@ -1,0 +1,1 @@
+trade_id,symbol,side,signal,confidence,entry_price,qty,stop_loss,take_profit,opened_at,exit_price,closed_at,pnl,exit_reason,duration_minutes,status

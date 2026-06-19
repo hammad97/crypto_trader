@@ -1,0 +1,25 @@
+2026-06-20 00:30:00,512 [INFO    ] main — Command: validate | Exchange: binance | Pair: BTC/USDT | Timeframe: 1h | Paper: False
+2026-06-20 00:30:44,231 [INFO    ] main — Command: validate | Exchange: binance | Pair: BTC/USDT | Timeframe: 1h | Paper: True
+2026-06-20 00:31:01,945 [INFO    ] main — Command: dashboard | Exchange: binance | Pair: BTC/USDT | Timeframe: 1h | Paper: True
+2026-06-20 00:31:45,683 [INFO    ] data.fetcher — Fetching 500 1h candles for BTC/USDT from binance…
+2026-06-20 00:31:45,715 [INFO    ] data.fetcher — Sandbox mode ON for binance
+2026-06-20 00:34:49,505 [INFO    ] main — Command: dashboard | Exchange: binance | Pair: BTC/USDT | Timeframe: 1h | Paper: True
+2026-06-20 00:35:00,802 [INFO    ] data.fetcher — Fetching 500 1h candles for BTC/USDT from binance…
+2026-06-20 00:35:04,049 [INFO    ] data.fetcher — Fetched 500 candles. Latest close: 63006.71
+2026-06-20 00:35:26,361 [INFO    ] models.ensemble — Training ensemble on 298 samples with 31 features
+2026-06-20 00:35:26,365 [INFO    ] models.ensemble — Label distribution: {0.0: 250, 1.0: 26, -1.0: 22}
+2026-06-20 00:35:26,381 [INFO    ] models.ensemble — Ensemble members: ['rf', 'gb', 'xgb']
+2026-06-20 00:35:45,171 [INFO    ] models.ensemble — Ensemble training complete. CV accuracy: 0.731
+2026-06-20 00:35:45,365 [INFO    ] models.ensemble — Ensemble prediction: HOLD (conf 0.92) | probs: {'SELL': 0.0462, 'HOLD': 0.9223, 'BUY': 0.0315}
+2026-06-20 00:36:14,215 [INFO    ] models.ensemble — Ensemble prediction: HOLD (conf 0.92) | probs: {'SELL': 0.0462, 'HOLD': 0.9223, 'BUY': 0.0315}
+2026-06-20 00:36:14,467 [INFO    ] data.fetcher — Fetching 500 1h candles for ADA/USDT from binance…
+2026-06-20 00:36:17,628 [INFO    ] data.fetcher — Fetched 500 candles. Latest close: 0.16
+2026-06-20 00:36:17,793 [INFO    ] models.ensemble — Ensemble prediction: BUY (conf 0.72) | probs: {'SELL': 0.0421, 'HOLD': 0.2359, 'BUY': 0.722}
+2026-06-20 00:36:20,571 [INFO    ] models.ensemble — Training ensemble on 298 samples with 31 features
+2026-06-20 00:36:20,574 [INFO    ] models.ensemble — Label distribution: {0.0: 164, -1.0: 68, 1.0: 66}
+2026-06-20 00:36:20,580 [INFO    ] models.ensemble — Ensemble members: ['rf', 'gb', 'xgb']
+2026-06-20 00:36:39,258 [INFO    ] models.ensemble — Ensemble training complete. CV accuracy: 0.384
+2026-06-20 00:36:39,436 [INFO    ] models.ensemble — Ensemble prediction: HOLD (conf 0.80) | probs: {'SELL': 0.0983, 'HOLD': 0.796, 'BUY': 0.1056}
+2026-06-20 00:37:33,120 [INFO    ] models.ensemble — Ensemble prediction: HOLD (conf 0.80) | probs: {'SELL': 0.0983, 'HOLD': 0.796, 'BUY': 0.1056}
+2026-06-20 00:37:36,760 [INFO    ] models.ensemble — Ensemble prediction: HOLD (conf 0.80) | probs: {'SELL': 0.0983, 'HOLD': 0.796, 'BUY': 0.1056}
+2026-06-20 00:37:40,894 [INFO    ] models.ensemble — Ensemble prediction: HOLD (conf 0.80) | probs: {'SELL': 0.0983, 'HOLD': 0.796, 'BUY': 0.1056}
